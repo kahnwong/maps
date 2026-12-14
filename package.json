@@ -35,16 +35,19 @@
   "devDependencies": {
     "@quasar/app-vite": "^3.4.1",
     "@types/node": "^22.19.11",
+    "@vue/devtools-api": "^8.2.1",
     "autoprefixer": "^10.4.27",
     "oxfmt": "^0.x",
     "oxlint": "^1.x",
     "oxlint-tsgolint": "^7.0.2001",
-    "postcss": "^8.5.8",
+    "postcss": "^8.5.35",
     "typescript": "^6.0.0",
     "vue-tsc": "^3.3.3"
   },
   "engines": {
-    "node": ">= 26 || ^24 || ^22.12"
+    "node": ">= 26 || ^24 || ^22.12",
+    "yarn": "^4.0.0"
   },
+  "packageManager": "yarn@4.19.0",
   "productName": "Maps"
 }
